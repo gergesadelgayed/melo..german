@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melo - تعلم ألماني باللعب</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* ===== Reset & Base ===== */
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Roboto',sans-serif;}
+body{line-height:1.6;background:#f5f5f5;color:#222;}
+
+/* ===== Container ===== */
+.container{width:90%;max-width:1200px;margin:auto;}
+
+/* ===== Header ===== */
+header{background:#0d3b66;color:#fff;padding:1rem 0;display:flex;justify-content:space-between;align-items:center;}
+header h1{font-size:2rem;}
+header nav a{color:#fff;margin-left:1rem;text-decoration:none;font-weight:bold;transition:0.3s;}
+header nav a:hover{color:#ffcd3c;}
+
+/* ===== Hero ===== */
+.hero{background:linear-gradient(to right,#ffcd3c,#ff6f61);padding:4rem 0;text-align:center;color:#222;}
+.hero h2{font-size:2.5rem;margin-bottom:1rem;}
+.hero p{font-size:1.2rem;margin-bottom:2rem;}
+.btn{display:inline-block;padding:0.8rem 2rem;background:#0d3b66;color:#fff;text-decoration:none;font-weight:bold;border-radius:10px;transition:0.3s;}
+.btn:hover{background:#ff6f61;}
+
+/* ===== Features ===== */
+.features{padding:4rem 0;text-align:center;}
+.features h2{margin-bottom:2rem;font-size:2rem;}
+.feature-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;}
+.card{background:#fff;padding:2rem;border-radius:15px;width:300px;box-shadow:0 4px 20px rgba(0,0,0,0.1);transition:0.3s;}
+.card:hover{transform:translateY(-10px);box-shadow:0 6px 30px rgba(0,0,0,0.15);}
+.card h3{margin-bottom:1rem;color:#0d3b66;}
+
+/* ===== Games ===== */
+.games{background:#f0f0f0;padding:4rem 0;text-align:center;}
+.game-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:2rem;}
+.game-cards button{margin-top:1rem;padding:0.5rem 1.5rem;border:none;border-radius:10px;background:#ff6f61;color:#fff;cursor:pointer;font-weight:bold;transition:0.3s;}
+.game-cards button:hover{background:#0d3b66;}
+
+/* ===== Subscribe ===== */
+.subscribe{background:#0d3b66;color:#fff;padding:4rem 0;text-align:center;}
+.subscribe h2{margin-bottom:1rem;font-size:2rem;}
+
+/* ===== Footer ===== */
+footer{background:#222;color:#fff;padding:1rem 0;text-align:center;}
+
+/* ===== Responsive ===== */
+@media(max-width:768px){
+  .feature-cards,.game-cards{flex-direction:column;align-items:center;}
+  header nav{margin-top:1rem;display:flex;flex-direction:column;}
+  header nav a{margin-left:0;margin-top:0.5rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <h1>🐱 Melo</h1>
+  <nav>
+    <a href="#features">المميزات</a>
+    <a href="#games">الألعاب</a>
+    <a href="#subscribe">اشترك</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container">
+    <h2>تعلم الألماني بطريقة ممتعة 🎮</h2>
+    <p>مع القطة Melo هتلعب وتتعلم ألماني بسرعة وبمتعة، كل كلمة وجملة هتفضل في دماغك!</p>
+    <a href="#subscribe" class="btn">ابدأ دلوقتي</a>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="features">
+  <div class="container">
+    <h2>مميزات Melo</h2>
+    <div class="feature-cards">
+      <div class="card">
+        <h3>🎮 ألعاب تفاعلية</h3>
+        <p>Word Match، Grammar Quiz، Listening Game وكلها ممتعة!</p>
+      </div>
+      <div class="card">
+        <h3>📈 نقاط ومستويات</h3>
+        <p>اكسب XP وارتقِ في المستويات مع كل تحدي جديد.</p>
+      </div>
+      <div class="card">
+        <h3>🔊 نطق ألماني</h3>
+        <p>استمع للكلمات الألمانية وطوّر مهاراتك بسرعة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Games Section -->
+<section id="games" class="games">
+  <div class="container">
+    <h2>نماذج الألعاب</h2>
+    <div class="game-cards">
+      <div class="card">
+        <h3>Word Match</h3>
+        <p>اختر معنى الكلمة الصحيحة وحاول تكسب نقاط!</p>
+        <button onclick="alert('اللعبة في النسخة القادمة!')">ابدأ اللعبة</button>
+      </div>
+      <div class="card">
+        <h3>Grammar Quiz</h3>
+        <p>صحح الجملة وحاول ما تغلطش!</p>
+        <button onclick="alert('اللعبة في النسخة القادمة!')">ابدأ اللعبة</button>
+      </div>
+      <div class="card">
+        <h3>Listening Game</h3>
+        <p>استمع للكلمة وحدد المعنى الصحيح.</p>
+        <button onclick="alert('اللعبة في النسخة القادمة!')">ابدأ اللعبة</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Subscribe Section -->
+<section id="subscribe" class="subscribe">
+  <div class="container">
+    <h2>اشترك الآن</h2>
+    <p>احصل على كل الألعاب والمستويات واحترف الألماني مع Melo!</p>
+    <a href="#" class="btn">اشترك في البريميم</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <p>© 2026 Melo. جميع الحقوق محفوظة.</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script>
+// Interactivity
+console.log("Melo Website Ready!");
+document.querySelectorAll(".game-cards button").forEach(btn=>{
+  btn.addEventListener("click",()=>alert("اللعبة في النسخة القادمة! 😉"));
+});
+</script>
+
+</body>
+</html>
+
+   
